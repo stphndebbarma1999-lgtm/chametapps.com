@@ -3,6 +3,7 @@ import { ExternalButton } from "@/components/Buttons";
 import { Faq, type FaqItem } from "@/components/Faq";
 import { GuideBlock } from "@/components/GuideBlock";
 import { Hero } from "@/components/Hero";
+import { JsonLd } from "@/components/JsonLd";
 import { ImageNote } from "@/components/ImageNote";
 import { LongForm } from "@/components/LongForm";
 import { NextSteps } from "@/components/NextSteps";
@@ -13,6 +14,7 @@ import { WaveDivider } from "@/components/WaveDivider";
 import { agencyWithdrawalContent } from "@/content/pages/agency-withdrawal";
 import { guideImages } from "@/lib/guides";
 import { pageMetadata } from "@/lib/routes";
+import { howToSchema } from "@/lib/seo";
 import { LINKS } from "@/lib/site";
 
 export const metadata = pageMetadata("agencyWithdrawal");
@@ -37,6 +39,23 @@ export default function AgencyWithdrawalPage() {
           separately.
         </p>
       </Hero>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          ...howToSchema(
+            "How to withdraw Chamet agency commission",
+            "Bind MetWallet, confirm the settlement report, and submit a Chamet agency commission withdrawal.",
+            "/chamet-agency-withdrawal/",
+            [
+              { name: "Bind MetWallet in the agency dashboard", text: "Open the Chamet agency dashboard, go to My Profile, then MetWallet account section, and choose Bind Wallet. Verify access and complete the requested account information." },
+              { name: "Open MetWallet and verify", text: "Tap Go to MetWallet, read the terms, tick the agreement if you agree, choose a verification method such as Phone, enter the OTP, and confirm." },
+              { name: "Check the settlement report", text: "In MetWallet, open the commission history or settlement report and confirm the settled amount." },
+              { name: "Confirm the minimum amount", text: "The minimum agency withdrawal is $10. Check the amount shown before submitting." },
+              { name: "Submit and track the request", text: "Send the request before 2 AM UTC for same-cycle processing, then track the withdrawal status in MetWallet." },
+            ],
+          ),
+        }}
+      />
 
       <WaveDivider />
       <Section tone="surface" labelledBy="open-profile" deco={[{ top: "6%", right: "3%", size: 100, mobile: true }, { bottom: "8%", left: "1%", size: 80 }]}>

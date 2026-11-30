@@ -4,5 +4,5 @@ import { JsonLd } from "./JsonLd";
 
 /** WebPage (or BlogPosting) JSON-LD for a route, including speakable and breadcrumb references. */
 export function PageSchema({ page, wordCount }: { page: RouteKey; wordCount?: number }) {
-  return <JsonLd data={{ "@context": "https://schema.org", ...webPageSchema(page, wordCount) }} />;
+  return <JsonLd data={webPageSchema(page, wordCount)} />;
 }

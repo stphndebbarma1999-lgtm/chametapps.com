@@ -2,6 +2,7 @@ import { Banner } from "@/components/Banner";
 import { Faq, type FaqItem } from "@/components/Faq";
 import { GuideBlock } from "@/components/GuideBlock";
 import { Hero } from "@/components/Hero";
+import { JsonLd } from "@/components/JsonLd";
 import { ImageNote } from "@/components/ImageNote";
 import { LongForm } from "@/components/LongForm";
 import { NextSteps } from "@/components/NextSteps";
@@ -13,6 +14,7 @@ import { WaveDivider } from "@/components/WaveDivider";
 import { metwalletContent } from "@/content/pages/metwallet";
 import { guideImages } from "@/lib/guides";
 import { pageMetadata } from "@/lib/routes";
+import { howToSchema } from "@/lib/seo";
 
 export const metadata = pageMetadata("metwallet");
 
@@ -24,6 +26,22 @@ export default function MetWalletPage() {
       <Hero page="metwallet" hero="metwallet" title="How to Withdraw From MetWallet">
         <p>This guide starts inside MetWallet. Check your available balance and follow the account requirements displayed before choosing a withdrawal method.</p>
       </Hero>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          ...howToSchema(
+            "How to withdraw from Chamet with MetWallet",
+            "Set up MetWallet, complete verification, add a withdrawal method, and track a Chamet withdrawal.",
+            "/metwallet-withdrawal/",
+            [
+              { name: "Open MetWallet from Chamet", text: "Open the Chamet app, go to My Earnings or the wallet section, and tap the MetWallet entry to connect or open your wallet." },
+              { name: "Complete identity verification", text: "Finish the required KYC or identity checks in MetWallet before requesting a withdrawal." },
+              { name: "Add a supported withdrawal method", text: "Choose an available withdrawal method in MetWallet and enter the required account details carefully." },
+              { name: "Submit and track the request", text: "Enter the withdrawal amount, submit the request, and track its status in MetWallet until it is processed." },
+            ],
+          ),
+        }}
+      />
 
       <Section labelledBy="stages">
         <QuickAnswer answer={metwalletContent.quickAnswer} />

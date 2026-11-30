@@ -37,7 +37,7 @@ export const ROUTES = {
     title: "Chamet Agency & Host Registration in India | ChametApps",
     description:
       "Join Chamet as an agency or host with step-by-step India guides for registration, agency login, app download and MetWallet withdrawal.",
-    keywords: ["chamet agency", "chamet registration", "chamet agency registration", "chamet host registration", "chamet app"],
+    keywords: ["chamet agency", "chamet registration", "chamet agency registration", "chamet host registration", "chamet app", "chamet agency india", "become chamet agent", "chamet host india"],
     hero: "home",
     priority: 1,
     lastModified: UPDATED,
@@ -48,7 +48,7 @@ export const ROUTES = {
     title: "Chamet Agency Registration in India: Step-by-Step Guide",
     description:
       "Create a Chamet agency account in six steps. Verify your phone, set a password, complete your profile and share host and agent invitations safely.",
-    keywords: ["chamet agency registration", "chamet agency registration process", "chamet agent account", "chamet agency in india"],
+    keywords: ["chamet agency registration", "chamet agency registration process", "chamet agent account", "chamet agency in india", "become chamet agent", "chamet agency commission", "chamet agent registration"],
     hero: "agency",
     priority: 0.9,
     lastModified: UPDATED,
@@ -59,7 +59,7 @@ export const ROUTES = {
     title: "Chamet Host Registration: Create Your Host Account",
     description:
       "Create your Chamet host account with a 14-step illustrated guide: registration, sign-in, email verification, face check and profile setup.",
-    keywords: ["chamet host registration", "chamet host account", "create chamet host account", "chamet host sign up"],
+    keywords: ["chamet host registration", "chamet host account", "create chamet host account", "chamet host sign up", "become chamet host", "chamet hostess registration", "chamet host india"],
     hero: "host",
     priority: 0.9,
     lastModified: UPDATED,
@@ -70,7 +70,7 @@ export const ROUTES = {
     title: "Chamet Agency Login & Dashboard Guide (2026)",
     description:
       "Open Chamet agency login, recover a forgotten password, find host and agent invite links, read reports and link MetWallet from My Profile.",
-    keywords: ["chamet agency login", "chamet agency login password", "chamet login", "chamet agency dashboard"],
+    keywords: ["chamet agency login", "chamet agency login password", "chamet login", "chamet agency dashboard", "chamet agent login", "chamet dashboard login", "chamet agency panel"],
     hero: "dashboard",
     priority: 0.85,
     lastModified: UPDATED,
@@ -81,7 +81,7 @@ export const ROUTES = {
     title: "Chamet Withdrawal Guide: Host, Agency & MetWallet",
     description:
       "Compare Chamet host, agency and MetWallet withdrawal stages. Learn wallet linking, minimums, pending statuses and what to check before cash out.",
-    keywords: ["chamet withdrawal", "chamet withdrawal guide", "chamet payment", "chamet payout"],
+    keywords: ["chamet withdrawal", "chamet withdrawal guide", "chamet payment", "chamet payout", "chamet cash out", "chamet withdrawal india", "chamet earnings withdrawal"],
     hero: "withdrawals",
     priority: 0.8,
     lastModified: UPDATED,
@@ -92,7 +92,7 @@ export const ROUTES = {
     title: "How to Withdraw Money From Chamet App: Host Guide",
     description:
       "Learn how to withdraw money from the Chamet app: find My Earning, check conditions, bind MetWallet and confirm your host withdrawal request.",
-    keywords: ["how to withdraw money from chamet app", "chamet host withdrawal", "chamet withdraw", "chamet withdrawal minimum"],
+    keywords: ["how to withdraw money from chamet app", "chamet host withdrawal", "chamet withdraw", "chamet withdrawal minimum", "chamet host payout", "withdraw chamet earnings", "chamet cash withdrawal"],
     hero: "hostWithdrawal",
     parent: "withdrawal",
     priority: 0.75,
@@ -116,7 +116,7 @@ export const ROUTES = {
     title: "MetWallet Withdrawal for Chamet: Cash Out in India",
     description:
       "Complete MetWallet cash out for Chamet in eight steps: verify your account, bind a payout method, set a payment password and track the transfer.",
-    keywords: ["metwallet withdrawal", "metwallet cash out", "metwallet chamet", "metwallet withdrawal india"],
+    keywords: ["metwallet chamet", "metwallet withdrawal", "bind metwallet chamet", "metwallet setup", "metwallet kyc", "metwallet withdrawal india", "chamet metwallet binding"],
     hero: "metwallet",
     parent: "withdrawal",
     priority: 0.75,
@@ -128,7 +128,7 @@ export const ROUTES = {
     title: "Chamet App Download & Login Guide (Android & iOS)",
     description:
       "Find the official Chamet app download route, install on Android or iPhone, and tell app login, host registration and agency login apart.",
-    keywords: ["chamet app download", "chamet app", "chamet app download for android", "chamet app download for iphone"],
+    keywords: ["chamet app download", "chamet apk download", "download chamet app", "chamet app install", "chamet app download for android", "chamet app login", "chamet latest version download"],
     hero: "download",
     priority: 0.8,
     lastModified: UPDATED,
@@ -150,7 +150,7 @@ export const ROUTES = {
     title: "Chamet Help: Login, Registration & Withdrawal Problems",
     description:
       "Fix Chamet registration, login and withdrawal problems: missing codes, blank dashboard pages, unlinked wallets, pending payouts and failed transfers.",
-    keywords: ["chamet help", "chamet withdrawal problem", "chamet login problem", "chamet registration problem"],
+    keywords: ["chamet help", "chamet support", "chamet guide", "chamet faq", "chamet withdrawal problem", "chamet login problem", "chamet help india"],
     hero: "help",
     priority: 0.75,
     lastModified: UPDATED,
@@ -161,7 +161,7 @@ export const ROUTES = {
     title: "Chamet Agency & Host Blog: Guides, Tips & Payout Help",
     description:
       "Practical Chamet guides for Indian hosts and agencies: commissions, Beans conversion, login fixes, withdrawal problems, MetWallet KYC and more.",
-    keywords: ["chamet blog", "chamet agency guide", "chamet host guide", "chamet tips"],
+    keywords: ["chamet blog", "chamet agency guide", "chamet host guide", "chamet tips", "chamet earning tips", "chamet withdrawal help", "chamet guides india"],
     hero: "help",
     priority: 0.7,
     lastModified: UPDATED,
@@ -172,7 +172,7 @@ export const ROUTES = {
     title: "About ChametApps.com: Chamet Agency Guidance in India",
     description:
       "Learn who runs ChametApps.com, how our Chamet agency and host guidance works, how we review sources and where we stand versus the official app.",
-    keywords: ["about chametapps", "chamet agency website", "chamet agency guidance"],
+    keywords: ["about chametapps", "chamet agency website", "chamet agency guidance", "chametapps.com", "chamet agency india", "independent chamet agency guide"],
     hero: "aboutContact",
     priority: 0.5,
     lastModified: UPDATED,
@@ -194,7 +194,7 @@ export const ROUTES = {
     title: "Privacy Policy | ChametApps.com",
     description:
       "How ChametApps.com handles technical data, optional analytics, WhatsApp messages, outbound links and the information you choose to share.",
-    keywords: ["chametapps privacy policy", "privacy policy"],
+    keywords: ["chametapps privacy policy", "privacy policy", "chametapps data policy", "website privacy policy"],
     hero: "aboutContact",
     priority: 0.3,
     lastModified: UPDATED,
@@ -205,7 +205,7 @@ export const ROUTES = {
     title: "Terms of Use | ChametApps.com",
     description:
       "Read the terms for using ChametApps.com guides, agency referral registration links and WhatsApp help, including limits and responsibilities.",
-    keywords: ["chametapps terms", "terms of use"],
+    keywords: ["chametapps terms", "terms of use", "chametapps terms and conditions", "website terms of use"],
     hero: "aboutContact",
     priority: 0.3,
     lastModified: UPDATED,
@@ -216,7 +216,7 @@ export const ROUTES = {
     title: "Disclaimer | ChametApps.com",
     description:
       "ChametApps.com is an independent agency guidance site, not the official Chamet platform. Read about referral links, earnings and changing rules.",
-    keywords: ["chametapps disclaimer", "chamet agency disclaimer"],
+    keywords: ["chametapps disclaimer", "chamet agency disclaimer", "not official chamet", "independent chamet agency disclaimer"],
     hero: "aboutContact",
     priority: 0.3,
     lastModified: UPDATED,
@@ -227,7 +227,7 @@ export const ROUTES = {
     title: "Chamet Agency Commission Explained: Rates & Reports",
     description:
       "Understand how Chamet agency commission is calculated, where to find your ratio, how reports differ from payouts and which numbers to check first.",
-    keywords: ["chamet agency commission", "chamet agency commission ratio", "chamet agency salary", "chamet commission report"],
+    keywords: ["chamet agency commission", "chamet agency commission ratio", "chamet agency salary", "chamet commission report", "chamet agent commission rate", "chamet agency earnings", "chamet override commission"],
     hero: "agency",
     parent: "blog",
     priority: 0.7,
@@ -241,7 +241,7 @@ export const ROUTES = {
     title: "Chamet Beans to Dollars: Conversion & Payout Guide",
     description:
       "Convert Chamet Beans to dollars with the 10,000 Beans = US$1 rule, then see why your Indian rupee payout can be lower after fees and FX.",
-    keywords: ["chamet beans to dollars", "chamet beans to rupees", "chamet beans conversion", "chamet 10000 beans"],
+    keywords: ["chamet beans to dollars", "chamet beans to rupees", "chamet beans conversion", "chamet 10000 beans", "chamet beans value", "chamet beans rate", "chamet diamonds to rupees"],
     hero: "host",
     parent: "blog",
     priority: 0.7,
@@ -255,7 +255,7 @@ export const ROUTES = {
     title: "Chamet Withdrawal Pending? 7 Checks Before You Retry",
     description:
       "A Chamet withdrawal can sit pending for several reasons. Work through these seven checks before you retry, cancel or contact support.",
-    keywords: ["chamet withdrawal pending", "chamet withdrawal not received", "chamet withdrawal problem", "chamet payout pending"],
+    keywords: ["chamet withdrawal pending", "chamet withdrawal not received", "chamet withdrawal problem", "chamet payout pending", "chamet withdrawal status", "chamet payment pending", "chamet withdrawal delay"],
     hero: "withdrawals",
     parent: "blog",
     priority: 0.7,
@@ -412,7 +412,7 @@ export const ROUTES = {
     title: "Chamet Account Banned? Appeal Steps and Scam Warnings",
     description:
       "Read the notice, tell a restriction from a ban, and appeal once with evidence. Plus why paid 'unban' offers make the situation worse.",
-    keywords: ["chamet account banned", "chamet account suspended", "chamet account restricted", "chamet unban"],
+    keywords: ["chamet account banned", "chamet account suspended", "chamet account restricted", "chamet unban", "chamet ban reason", "chamet account recovery", "chamet suspended account fix"],
     hero: "help",
     parent: "blog",
     priority: 0.7,
@@ -426,7 +426,7 @@ export const ROUTES = {
     title: "Chamet App Not Working? Fix Crashes and Black Camera",
     description:
       "Diagnose the failing layer: launch, network, permissions, version or stream. Safe fixes in order, and what to send support if nothing works.",
-    keywords: ["chamet app not working", "chamet app crash", "chamet app not opening", "chamet app problem"],
+    keywords: ["chamet app not working", "chamet app crash", "chamet app not opening", "chamet app problem", "chamet app not loading", "chamet black screen", "chamet camera not working"],
     hero: "download",
     parent: "blog",
     priority: 0.7,
@@ -440,7 +440,7 @@ export const ROUTES = {
     title: "Chamet Customer Care Number: Real Support vs Scams",
     description:
       "Chamet does not publish a public phone helpline. Learn the official support route, what to have ready and how to spot fake customer care numbers.",
-    keywords: ["chamet customer care number", "chamet customer care", "chamet support number", "chamet helpline"],
+    keywords: ["chamet customer care number", "chamet customer care", "chamet support number", "chamet helpline", "chamet support contact", "chamet help number", "chamet official support"],
     hero: "help",
     parent: "blog",
     priority: 0.7,
@@ -454,7 +454,7 @@ export const ROUTES = {
     title: "Is Chamet Safe? Money, Privacy and Scam Risks",
     description:
       "An honest safety read for Indian hosts and agencies: the common scams, privacy settings worth changing, age rules and what no guide can verify.",
-    keywords: ["is chamet safe", "chamet app safe or not", "chamet scam", "chamet safety"],
+    keywords: ["is chamet safe", "chamet app safe or not", "chamet scam", "chamet safety", "is chamet legit", "chamet app real or fake", "chamet safety india"],
     hero: "home",
     parent: "blog",
     priority: 0.7,
@@ -468,7 +468,7 @@ export const ROUTES = {
     title: "Chamet Agency Commission Not Received? 8 Checks",
     description:
       "Commission shows calculated but never arrives? Check the period, the payable status and the wallet used before treating an agency payment as missing.",
-    keywords: ["chamet agency commission not received", "chamet commission payment pending", "chamet agency payment problem", "chamet commission not showing"],
+    keywords: ["chamet agency commission not received", "chamet commission payment pending", "chamet agency payment problem", "chamet commission not showing", "chamet agent commission missing", "chamet agency payout not received", "chamet commission delay"],
     hero: "agency",
     parent: "blog",
     priority: 0.7,
@@ -482,7 +482,7 @@ export const ROUTES = {
     title: "Chamet Host Verification Failed: Fixes and Next Steps",
     description:
       "Fix a failed Chamet host verification: face check lighting, document matching, cooldowns and what to send support after a rejected attempt.",
-    keywords: ["chamet host verification failed", "chamet face verification failed", "chamet verification problem", "chamet host verification fix"],
+    keywords: ["chamet host verification failed", "chamet face verification failed", "chamet verification problem", "chamet host verification fix", "chamet verification rejected", "chamet host approval failed", "chamet face verification rejected"],
     hero: "host",
     parent: "blog",
     priority: 0.7,
