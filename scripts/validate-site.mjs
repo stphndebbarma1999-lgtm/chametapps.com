@@ -93,6 +93,8 @@ for (const path of pages) {
 
   // JSON-LD
   const blocks = attrAll(html, /<script type="application\/ld\+json">(.*?)<\/script>/gs);
+  let hasPageSchema = false;
+  let hasArticleSchema = false;
   for (const b of blocks) {
     let data;
     try {
@@ -100,6 +102,22 @@ for (const path of pages) {
     } catch {
       warn(`${path}: invalid JSON-LD`);
       continue;
+    }
+    const schemaNodes = Array.isArray(data["@graph"]) ? data["@graph"] : [data];
+    const pageNode = schemaNodes.find((node) => node["@id"] === SITE + path + "#webpage");
+    if (pageNode) {
+      hasPageSchema = true;
+      if (!Array.isArray(pageNode.keywords) || pageNode.keywords.length === 0) {
+        warn(`${path}: WebPage schema has no page-specific keywords`);
+      }
+    }
+    if (pageNode && path.startsWith("/blog/") && path !== "/blog/") {
+      const articleNode = schemaNodes.find((node) => node["@id"] === SITE + path + "#article");
+      if (!articleNode || articleNode["@type"] !== "BlogPosting" || articleNode.mainEntityOfPage?.["@id"] !== SITE + path + "#webpage") {
+        warn(`${path}: missing linked BlogPosting schema`);
+      } else {
+        hasArticleSchema = true;
+      }
     }
     if (data["@type"] === "BreadcrumbList") {
       const last = data.itemListElement.at(-1);
@@ -119,6 +137,8 @@ for (const path of pages) {
     // Match schema types only, not prose that happens to contain words like "review".
     if (/"@type"\s*:\s*"(Review|AggregateRating|LocalBusiness)"/.test(JSON.stringify(data))) warn(`${path}: forbidden schema type`);
   }
+  if (!hasPageSchema) warn(`${path}: missing self-referencing WebPage schema`);
+  if (path.startsWith("/blog/") && path !== "/blog/" && !hasArticleSchema) warn(`${path}: missing linked BlogPosting schema`);
 }
 
 for (const href of internal) {

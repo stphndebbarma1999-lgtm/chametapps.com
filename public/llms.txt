@@ -2,7 +2,7 @@
 
 > Independent, source-checked guidance for Chamet agency and host onboarding in India. Not the official Chamet website. The site publishes an agency referral registration route and explains registration, the agency dashboard, Beans and MetWallet withdrawals in plain English.
 
-Last reviewed: 27 November 2026
+Last reviewed: 30 November 2026
 
 ## What this site is
 
@@ -46,6 +46,10 @@ Last reviewed: 27 November 2026
 - [Account banned](https://chametapps.com/blog/chamet-account-banned/): restriction versus ban, one honest appeal and the paid-unban trap.
 - [Customer care number](https://chametapps.com/blog/chamet-customer-care-number/): the official support route, fake-number signals and what to send.
 - [Is Chamet safe](https://chametapps.com/blog/is-chamet-safe/): money, privacy, age rules and the scam patterns that actually cause losses.
+- [App not working](https://chametapps.com/blog/chamet-app-not-working/): safe troubleshooting for launch, login, network, permissions and camera issues.
+- [Coins and recharge](https://chametapps.com/blog/chamet-coins-price/): pack pricing, budgeting, refunds and warnings about coin or diamond generators.
+- [Withdrawal pending and proof](https://chametapps.com/blog/chamet-withdrawal-pending/): status checks, references and evidence to keep without exposing private data.
+- [Account help](https://chametapps.com/chamet-help/): registration, login, payment troubleshooting and cautious account-deletion guidance.
 - [Host verification failed](https://chametapps.com/blog/chamet-host-verification-failed/): face-check lighting, document matching, cooldowns and support escalation.
 
 ## Key facts used on this site
@@ -63,6 +67,8 @@ Last reviewed: 27 November 2026
 - "Certified Chamet agency" appears as a description provided by the site owner; no certificate number or official badge is displayed.
 - Identity verification and payment decisions belong to Chamet, MetWallet and the relevant payment providers.
 - The site never asks for passwords, OTPs or payment passwords.
+- The site does not offer a modified APK, free-coin or free-diamond generator, or a guaranteed free-call bypass.
+- Account-deletion steps can change; readers are directed to current in-app settings or official support rather than an unverified shortcut.
 
 ## About & policies
 

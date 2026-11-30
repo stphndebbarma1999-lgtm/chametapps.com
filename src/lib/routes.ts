@@ -37,7 +37,7 @@ export const ROUTES = {
     title: "Chamet Agency & Host Registration in India | ChametApps",
     description:
       "Join Chamet as an agency or host with step-by-step India guides for registration, agency login, app download and MetWallet withdrawal.",
-    keywords: ["chamet agency", "chamet registration", "chamet agency registration", "chamet host registration", "chamet app", "chamet agency india", "become chamet agent", "chamet host india"],
+    keywords: ["chamet app", "chamet app kya hai", "chamet live video chat app", "chamet live call app", "how to use chamet app", "chamet registration", "chamet agency registration", "chamet host registration", "chamet agency india", "become chamet agent", "chamet host india"],
     hero: "home",
     priority: 1,
     lastModified: UPDATED,
@@ -59,7 +59,7 @@ export const ROUTES = {
     title: "Chamet Host Registration: Create Your Host Account",
     description:
       "Create your Chamet host account with a 14-step illustrated guide: registration, sign-in, email verification, face check and profile setup.",
-    keywords: ["chamet host registration", "chamet host account", "create chamet host account", "chamet host sign up", "become chamet host", "chamet hostess registration", "chamet host india"],
+    keywords: ["chamet host registration", "chamet host account", "create chamet host account", "chamet host sign up", "how to use chamet app as a host", "become chamet host", "chamet hostess registration", "chamet host india"],
     hero: "host",
     priority: 0.9,
     lastModified: UPDATED,
@@ -81,7 +81,7 @@ export const ROUTES = {
     title: "Chamet Withdrawal Guide: Host, Agency & MetWallet",
     description:
       "Compare Chamet host, agency and MetWallet withdrawal stages. Learn wallet linking, minimums, pending statuses and what to check before cash out.",
-    keywords: ["chamet withdrawal", "chamet withdrawal guide", "chamet payment", "chamet payout", "chamet cash out", "chamet withdrawal india", "chamet earnings withdrawal"],
+    keywords: ["chamet withdrawal", "chamet withdrawal guide", "chamet app withdrawal proof", "chamet withdrawal proof", "chamet payment", "chamet payout", "chamet cash out", "chamet withdrawal india", "chamet earnings withdrawal"],
     hero: "withdrawals",
     priority: 0.8,
     lastModified: UPDATED,
@@ -128,7 +128,7 @@ export const ROUTES = {
     title: "Chamet App Download & Login Guide (Android & iOS)",
     description:
       "Find the official Chamet app download route, install on Android or iPhone, and tell app login, host registration and agency login apart.",
-    keywords: ["chamet app download", "chamet apk download", "download chamet app", "chamet app install", "chamet app download for android", "chamet app login", "chamet latest version download"],
+    keywords: ["chamet app download", "chamet apk download", "download chamet app", "chamet app install", "chamet app for android", "chamet app for ios", "chamet app download latest version", "chamet app login", "chamet mod apk safety"],
     hero: "download",
     priority: 0.8,
     lastModified: UPDATED,
@@ -150,10 +150,10 @@ export const ROUTES = {
     title: "Chamet Help: Login, Registration & Withdrawal Problems",
     description:
       "Fix Chamet registration, login and withdrawal problems: missing codes, blank dashboard pages, unlinked wallets, pending payouts and failed transfers.",
-    keywords: ["chamet help", "chamet support", "chamet guide", "chamet faq", "chamet withdrawal problem", "chamet login problem", "chamet help india"],
+    keywords: ["chamet help", "chamet support", "chamet guide", "chamet faq", "chamet withdrawal problem", "chamet login problem", "chamet app account delete kaise kare", "chamet help india"],
     hero: "help",
     priority: 0.75,
-    lastModified: UPDATED,
+    lastModified: "2026-11-30",
   },
   blog: {
     path: "/blog/",
@@ -261,7 +261,7 @@ export const ROUTES = {
     priority: 0.7,
     type: "article",
     published: "2026-10-15",
-    lastModified: UPDATED,
+    lastModified: "2026-11-30",
   },
   postMetwalletKyc: {
     path: "/blog/metwallet-kyc-verification/",
@@ -297,7 +297,7 @@ export const ROUTES = {
     title: "Chamet Host Earnings Guide: Beans, Bonuses & Payouts",
     description:
       "See how Chamet host earnings work, what Beans are worth, how bonuses and agency support fit in, and when a payout becomes withdrawable.",
-    keywords: ["chamet host earnings", "chamet host salary", "chamet host income", "chamet beans earning"],
+    keywords: ["chamet host earnings", "chamet earning app", "chamet app se paise kaise kamaye", "chamet host salary", "chamet host income", "chamet beans earning"],
     hero: "host",
     parent: "blog",
     priority: 0.7,
@@ -311,13 +311,13 @@ export const ROUTES = {
     title: "Chamet App Download & Install: Android and iPhone",
     description:
       "Install Chamet safely on Android or iPhone, avoid modified APKs, fix download errors and sign in with the account you registered.",
-    keywords: ["chamet app download install", "chamet apk", "chamet app install", "chamet app for iphone"],
+    keywords: ["chamet app download install", "chamet app download latest version", "chamet mod apk", "chamet app install", "chamet app for android", "chamet app for iphone", "how to use chamet app"],
     hero: "download",
     parent: "blog",
     priority: 0.7,
     type: "article",
     published: "2026-11-02",
-    lastModified: UPDATED,
+    lastModified: "2026-11-30",
   },
   postProfile: {
     path: "/blog/chamet-host-profile-tips/",
@@ -381,6 +381,7 @@ export const ROUTES = {
       "Host, agency or platform rewards: the three routes that actually pay, the Bean-to-rupee maths, first-month plan and the offers that never pay.",
     keywords: [
       "chamet me paise kaise kamaye",
+      "chamet app se paise kaise kamaye",
       "chamet se paise kaise kamaye",
       "chamet par paise kaise kamaye",
       "chamet money earning",
@@ -398,13 +399,13 @@ export const ROUTES = {
     title: "Chamet Coins Price: Packs, Gifts and Real Cost",
     description:
       "Why a coin pack costs what it does, how to work out the real cost of a gift, and how to spot resellers and generators that cost you the account.",
-    keywords: ["chamet coins price", "chamet coins", "chamet coin rate", "chamet recharge"],
+    keywords: ["chamet coins price", "chamet coins", "chamet app free coins", "chamet app free diamond trick", "chamet app diamond recharge", "chamet diamond recharge", "chamet coin rate", "chamet recharge"],
     hero: "withdrawals",
     parent: "blog",
     priority: 0.7,
     type: "article",
     published: "2026-11-27",
-    lastModified: UPDATED,
+    lastModified: "2026-11-30",
   },
   postAccountBanned: {
     path: "/blog/chamet-account-banned/",
@@ -440,7 +441,7 @@ export const ROUTES = {
     title: "Chamet Customer Care Number: Real Support vs Scams",
     description:
       "Chamet does not publish a public phone helpline. Learn the official support route, what to have ready and how to spot fake customer care numbers.",
-    keywords: ["chamet customer care number", "chamet customer care", "chamet support number", "chamet helpline", "chamet support contact", "chamet help number", "chamet official support"],
+    keywords: ["chamet app customer care number", "chamet customer care number", "chamet customer care", "chamet support number", "chamet helpline", "chamet support contact", "chamet help number", "chamet official support"],
     hero: "help",
     parent: "blog",
     priority: 0.7,

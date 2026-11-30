@@ -22,10 +22,12 @@ export function organizationSchema(): Json {
     },
     image: absoluteUrl("/images/brand/icon-512.png"),
     description:
-      "Independent Chamet agency website (certified agency, owner-stated) providing illustrated agency and host registration, dashboard and withdrawal guidance for users in India. Not the official Chamet platform.",
+      "Independent Chamet guidance website for India covering agency and host registration, app installation, account safety and payout workflows. Not operated by Chamet; agency status is described by the site owner.",
     areaServed: { "@type": "Country", name: "India" },
     knowsLanguage: ["en", "hi"],
     knowsAbout: [
+      "Chamet live video chat app",
+      "Chamet app installation and account safety",
       "Chamet agency registration",
       "Chamet host registration",
       "Chamet agency dashboard",
@@ -35,7 +37,7 @@ export function organizationSchema(): Json {
     contactPoint: [
       {
         "@type": "ContactPoint",
-        contactType: "customer support",
+        contactType: "independent website guidance",
         telephone: "+91-9233262700",
         url: LINKS.whatsappChat,
         areaServed: "IN",
@@ -83,38 +85,61 @@ export function webPageSchema(key: RouteKey, wordCount?: number): Json {
   const img = heroImage(route.hero);
   const isArticle = route.type === "article";
   const type =
-    isArticle ? "BlogPosting" :
+    isArticle ? "WebPage" :
     key === "about" ? "AboutPage" :
     key === "contact" ? "ContactPage" :
     key === "blog" ? "CollectionPage" :
     "WebPage";
-  const datePublished = route.published ?? route.lastModified;
-  return {
-    "@context": "https://schema.org",
+  const webpage: Json = {
     "@type": type,
     "@id": `${url}#webpage`,
     url,
     name: route.title,
-    headline: route.title,
     description: route.description,
     inLanguage: "en-IN",
     isPartOf: { "@id": SITE_ID },
-    ...(isArticle
-      ? {
-          mainEntityOfPage: { "@type": "WebPage", "@id": `${url}#webpage` },
-          articleSection: "Chamet guides",
-        }
-      : {}),
-    primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(img.src) },
+    primaryImageOfPage: {
+      "@type": "ImageObject",
+      url: absoluteUrl(img.src),
+      width: img.width,
+      height: img.height,
+      caption: img.alt,
+    },
     image: [absoluteUrl(img.src)],
-    datePublished,
     dateModified: route.lastModified,
-    ...(wordCount && wordCount > 0 ? { wordCount } : {}),
-    author: { "@id": ORG_ID },
     publisher: { "@id": ORG_ID },
-    keywords: route.keywords.join(", "),
+    keywords: route.keywords,
+    about: { "@id": SERVICE_ID },
+    ...(isArticle ? { mainEntity: { "@id": `${url}#article` } } : {}),
     ...(key !== "home" ? { breadcrumb: { "@id": `${url}#breadcrumb` } } : {}),
     speakable: { "@type": "SpeakableSpecification", cssSelector: ["#quick-answer"] },
+  };
+
+  if (!isArticle) return { "@context": "https://schema.org", ...webpage };
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      webpage,
+      {
+        "@type": "BlogPosting",
+        "@id": `${url}#article`,
+        url,
+        headline: route.title,
+        description: route.description,
+        image: [absoluteUrl(img.og)],
+        datePublished: route.published,
+        dateModified: route.lastModified,
+        inLanguage: "en-IN",
+        articleSection: "Chamet guides",
+        keywords: route.keywords,
+        ...(wordCount && wordCount > 0 ? { wordCount } : {}),
+        author: { "@id": ORG_ID },
+        publisher: { "@id": ORG_ID },
+        mainEntityOfPage: { "@id": `${url}#webpage` },
+        isPartOf: { "@id": SITE_ID },
+      },
+    ],
   };
 }
 

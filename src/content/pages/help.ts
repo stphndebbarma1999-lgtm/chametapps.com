@@ -307,5 +307,6 @@ export const helpContent: PageContent = {
     { q: "How long should I wait before escalating?", a: "Wait until the processing estimate shown for your request has passed. For account restrictions, follow the stated review time. Escalate sooner if money went to a wrong destination or you suspect unauthorized access." },
     { q: "What details should I include in a support message?", a: "Account type, screen, exact error, date and time, reference or transaction ID, and one masked screenshot. List what you already tried. Never include passwords or codes." },
     { q: "Can I create a new account to bypass a restriction?", a: "No. Duplicate accounts can put both accounts at risk and do not resolve the original decision. Use the appeal or support route and fix the underlying issue." },
+    { q: "How do I delete my Chamet account?", a: "Check the account or privacy settings in the official app for the current deletion option, or contact Chamet through its in-app support. The exact process can change. Uninstalling the app alone does not confirm that an account or its data has been deleted; review any balance, data and recovery consequences before confirming." },
   ],
 };

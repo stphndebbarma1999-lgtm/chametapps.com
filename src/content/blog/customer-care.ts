@@ -9,6 +9,7 @@ export const postCustomerCare: BlogPost = {
   excerpt:
     "Chamet does not publish a public phone helpline. Here is the support route that actually works, what to have ready, and how to spot the fake numbers that circulate on YouTube and Telegram.",
   keywords: [
+    "chamet app customer care number",
     "chamet customer care number",
     "chamet customer care",
     "chamet support number",

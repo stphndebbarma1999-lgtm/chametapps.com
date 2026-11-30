@@ -4,13 +4,17 @@ export const postCoins: BlogPost = {
   slug: "chamet-coins-price",
   category: "Money",
   published: "2026-11-27",
-  updated: "2026-11-28",
+  updated: "2026-11-30",
   readingMinutes: 8,
   excerpt:
     "What coins are for, why the price of a pack is not the price of a gift, and how to work out what a month of gifting actually costs before you tap buy.",
   keywords: [
     "chamet coins price",
     "chamet coins",
+    "chamet app free coins",
+    "chamet app free diamond trick",
+    "chamet app diamond recharge",
+    "chamet diamond recharge",
     "chamet coin rate",
     "chamet recharge",
   ],
@@ -169,6 +173,14 @@ export const postCoins: BlogPost = {
     {
       q: "Are cheap coin resellers safe?",
       a: "No. Resold coins often come from fraudulent payments, and receiving them can get the account restricted. Only buy through the official in-app route.",
+    },
+    {
+      q: "Where can I recharge Chamet coins or diamonds?",
+      a: "Use the purchase screen inside the official app and review the current pack, currency and total before confirming. Prices can vary by store and region; this guide does not publish a fixed recharge rate or recommend third-party sellers.",
+    },
+    {
+      q: "Is there a free Chamet coin or diamond trick?",
+      a: "Do not trust coin or diamond generators, modified APKs or people asking for your login, OTP or a fee. They can put your account and payment details at risk. Check the official app for any current promotions; this guide does not provide a generator or bypass.",
     },
   ],
   related: [

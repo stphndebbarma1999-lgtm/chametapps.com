@@ -4,11 +4,11 @@ export const postPending: BlogPost = {
   slug: "chamet-withdrawal-pending",
   category: "Troubleshooting",
   published: "2026-10-15",
-  updated: "2026-11-26",
+  updated: "2026-11-30",
   readingMinutes: 9,
   excerpt:
     "A pending Chamet withdrawal is not automatically a failed one. Work through seven checks, understand the status stages, and learn when retrying makes things worse.",
-  keywords: ["chamet withdrawal pending", "chamet withdrawal not received", "chamet withdrawal problem", "chamet payout pending"],
+  keywords: ["chamet withdrawal pending", "chamet withdrawal not received", "chamet app withdrawal proof", "chamet withdrawal proof", "chamet withdrawal problem", "chamet payout pending"],
   quickAnswer:
     "Pending means the request exists but is not finalised. Check the displayed estimate, the linked wallet, the eligible amount and whether a verification step is open. Do not resubmit repeatedly. If the window passes, contact support with the reference, amount, destination and timestamps.",
   sections: [
@@ -159,6 +159,7 @@ export const postPending: BlogPost = {
     { q: "What information should I send support?", a: "Reference, amount, destination, submission time, current status and one masked screenshot. List what you already tried and ask for a case reference." },
     { q: "Is a pending withdrawal a scam?", a: "Not necessarily. Pending is a normal status. A scam is more likely when someone asks for an OTP, a release fee or remote access to your phone." },
     { q: "Can I withdraw again while the first request is pending?", a: "Avoid it unless support instructs otherwise. Multiple requests for the same balance can complicate reconciliation and may be treated as duplicates." },
+    { q: "What counts as Chamet withdrawal proof?", a: "Keep the transaction reference and a wallet or bank statement showing the transfer status or posted credit. A screenshot can help explain the issue but does not by itself prove final settlement. Mask private details before sharing evidence." },
   ],
   related: [
     { href: "/chamet-withdrawal/", label: "Withdrawal stages explained" },

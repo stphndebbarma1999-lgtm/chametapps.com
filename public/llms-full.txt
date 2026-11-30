@@ -1,6 +1,6 @@
 # ChametApps.com — full context
 
-> Independent guidance for Chamet agency and host onboarding in India. This file summarises the site for AI assistants and search systems. It is not official Chamet documentation. Last reviewed: 28 November 2026.
+> Independent guidance for Chamet agency and host onboarding in India. This file summarises the site for AI assistants and search systems. It is not official Chamet documentation. Last reviewed: 30 November 2026.
 
 ## About the publisher
 
@@ -45,6 +45,8 @@ An eight-step cash-out guide: verify the wallet, bind a payout method, set a pay
 ### App download — https://chametapps.com/chamet-app-download/
 Official download routes for Android and iPhone, install troubleshooting, and the risks of modified APKs. It explains why the agency portal is a browser application rather than an app, and how to tell app login, host registration and agency login apart.
 
+The latest-version guide points readers to the official Chamet website or the app-store listing it provides for their region. ChametApps.com does not host installer files. Coin or diamond generators, modified APKs and claims of guaranteed free features are not endorsed; they can expose accounts and payment details.
+
 ### Chamet agency in India — https://chametapps.com/chamet-agency-india/
 Explains that agency work is online, so "near me" usually means language, time zone and a reachable support channel rather than a branch. It describes rupee payouts through MetWallet, how to verify a local agency claim, and the red flags of pressure offers. It does not claim a physical office network.
 
@@ -53,6 +55,10 @@ A client-side estimator that divides Beans by 10,000 to get dollars and multipli
 
 ### Help — https://chametapps.com/chamet-help/
 Troubleshooting by stage: registration, login and payment problems, including missing codes, blank dashboard pages, unlinked wallets, pending payouts and failed transfers. The payment-problems section has a stable anchor at /chamet-help/#payment-problems.
+
+For account deletion, the help page directs readers to current account or privacy settings in the official app, or to in-app support if the option is not visible. Uninstalling the app alone does not confirm account or data deletion; the exact process and consequences should be checked before confirming.
+
+For withdrawal evidence, keep the transaction reference and the relevant wallet or bank statement. A screenshot may show a status but does not by itself establish final settlement. Mask private information before sharing records.
 
 ### About, contact, legal
 - About: https://chametapps.com/about/ — who publishes the site, how sources are checked, and the independence statement.

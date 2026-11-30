@@ -8,7 +8,7 @@ export const postEarnings: BlogPost = {
   readingMinutes: 10,
   excerpt:
     "How Chamet host earnings are built from Beans and gifts, what the published US$10 withdrawal minimum means, and how to plan a realistic first month without income promises.",
-  keywords: ["chamet host earnings", "chamet host salary", "how much do chamet hosts earn", "chamet host withdrawal minimum"],
+  keywords: ["chamet host earnings", "chamet earning app", "chamet app se paise kaise kamaye", "chamet host salary", "how much do chamet hosts earn", "chamet host withdrawal minimum"],
   quickAnswer:
     "Chamet hosts earn Beans from eligible activity such as gifts, and Chamet publishes a conversion of 10,000 Beans = US$1 with a US$10 minimum for withdrawing an eligible balance to MetWallet. Actual earnings vary widely with audience, schedule, language and support, so no honest guide can promise a monthly figure.",
   sections: [
