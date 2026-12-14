@@ -2,7 +2,7 @@
 
 > Independent, source-checked guidance for Chamet agency and host onboarding in India. Not the official Chamet website. The site publishes an agency referral registration route and explains registration, the agency dashboard, Beans and MetWallet withdrawals in plain English.
 
-Last reviewed: 30 November 2026
+Last reviewed: 14 December 2026
 
 ## What this site is
 
@@ -14,6 +14,7 @@ Last reviewed: 30 November 2026
 
 ## Core guides
 
+- [Home](https://chametapps.com/): overview of the two onboarding routes (agency and host), the dashboard, the withdrawal chain from Beans to MetWallet to rupees, and the site's position as an independent guidance resource.
 - [Chamet agency registration](https://chametapps.com/chamet-agency-registration/): six-step agency account creation, phone verification, password setup, profile and invitation links.
 - [Chamet host registration](https://chametapps.com/chamet-host-registration/): 14-step host sign-up, email verification, face check and profile setup.
 - [Agency login and dashboard](https://chametapps.com/chamet-agency-login/): portal sign-in, password recovery, invite links, host and agent reports, MetWallet binding.
@@ -22,12 +23,13 @@ Last reviewed: 30 November 2026
 - [Agency withdrawal](https://chametapps.com/chamet-agency-withdrawal/): linking MetWallet from My Profile and when commission becomes payable.
 - [MetWallet cash out](https://chametapps.com/metwallet-withdrawal/): verification, payout method, payment password and transfer tracking.
 - [App download](https://chametapps.com/chamet-app-download/): official install routes for Android and iPhone, and why modified APKs are risky.
-- [Help by stage](https://chametapps.com/chamet-help/): registration, login and payment troubleshooting with anchors.
+- [Help](https://chametapps.com/chamet-help/): registration, login and payment troubleshooting with anchors.
 - [Chamet agency in India](https://chametapps.com/chamet-agency-india/): what "agency near me" means for an online-first service, rupee payouts and how to verify a team.
+- [Beans to rupees calculator](https://chametapps.com/chamet-beans-to-rupees-calculator/): converts a Beans balance at 10,000 Beans = US$1 and estimates rupees with a user-entered rate.
 
 ## Blog guides
 
-- [Guides blog hub](https://chametapps.com/blog/): index of all 10 long-form Chamet guides grouped by topic.
+- [Guides blog hub](https://chametapps.com/blog/): index of all 22 long-form Chamet guides grouped by topic.
 - [Agency commission explained](https://chametapps.com/blog/chamet-agency-commission-explained/): ratio versus base, reports versus payments, monthly review.
 - [Beans to dollars](https://chametapps.com/blog/chamet-beans-to-dollars/): the published 10,000 Beans = US$1 rule and why the rupee credit differs.
 - [Withdrawal pending](https://chametapps.com/blog/chamet-withdrawal-pending/): seven checks, status stages, when to contact support.
@@ -46,11 +48,11 @@ Last reviewed: 30 November 2026
 - [Account banned](https://chametapps.com/blog/chamet-account-banned/): restriction versus ban, one honest appeal and the paid-unban trap.
 - [Customer care number](https://chametapps.com/blog/chamet-customer-care-number/): the official support route, fake-number signals and what to send.
 - [Is Chamet safe](https://chametapps.com/blog/is-chamet-safe/): money, privacy, age rules and the scam patterns that actually cause losses.
-- [App not working](https://chametapps.com/blog/chamet-app-not-working/): safe troubleshooting for launch, login, network, permissions and camera issues.
-- [Coins and recharge](https://chametapps.com/blog/chamet-coins-price/): pack pricing, budgeting, refunds and warnings about coin or diamond generators.
-- [Withdrawal pending and proof](https://chametapps.com/blog/chamet-withdrawal-pending/): status checks, references and evidence to keep without exposing private data.
-- [Account help](https://chametapps.com/chamet-help/): registration, login, payment troubleshooting and cautious account-deletion guidance.
 - [Host verification failed](https://chametapps.com/blog/chamet-host-verification-failed/): face-check lighting, document matching, cooldowns and support escalation.
+- [Chamet host first stream](https://chametapps.com/blog/chamet-host-first-stream/): first-stream checklist, running a session and common first-stream mistakes.
+- [Chamet host live-stream setup](https://chametapps.com/blog/chamet-host-live-setup/): phone and camera basics, lighting for Indian home rooms, network stability for upload, a test-stream checklist.
+- [Chamet agency invitees](https://chametapps.com/blog/chamet-agency-invitees/): the invite flow, record-keeping and onboarding new hosts under an agency.
+- [Chamet viewer interactions](https://chametapps.com/blog/chamet-viewer-interactions/): chat etiquette, gift rules and boundaries for hosts and viewers.
 
 ## Key facts used on this site
 

@@ -17,6 +17,10 @@ import { postProfile } from "./profile";
 import { postVersus } from "./versus";
 import { postIsChametSafe } from "./is-chamet-safe";
 import { postVerificationFailed } from "./verification-failed";
+import { postFirstStream } from "./first-stream";
+import { postHostLiveSetup } from "./host-live-setup";
+import { postAgencyInvitees } from "./agency-invitees";
+import { postViewerInteractions } from "./viewer-interactions";
 
 /** All published guides, newest first. */
 export const BLOG_POSTS: BlogPost[] = [
@@ -38,6 +42,10 @@ export const BLOG_POSTS: BlogPost[] = [
   postPending,
   postBeans,
   postCommission,
+  postFirstStream,
+  postHostLiveSetup,
+  postAgencyInvitees,
+  postViewerInteractions,
 ].sort((a, b) => (a.published < b.published ? 1 : -1));
 
 export const BLOG_CATEGORIES = Array.from(new Set(BLOG_POSTS.map((p) => p.category)));

@@ -5,14 +5,14 @@ Two gates protect the site: `npm run build` must compile every route, and `npm r
 ```powershell
 npm run typecheck   # tsc --noEmit
 npm run lint        # eslint .
-npm run build       # next build (36 prerendered outputs incl. metadata routes)
+npm run build       # next build (all prerendered routes and metadata routes)
 npm start -- -p 3123
 npm run validate:local
 ```
 
 `npm run validate:local` defaults to `http://localhost:3123`; pass another base URL (`npm run validate:local -- http://localhost:3000`) or set `BASE_URL`. The other gate (`npm run validate`) defaults to `http://localhost:3000`.
 
-The validator reads the sitemap, so a route that is missing from the sitemap is a route that is not checked. It currently expects **36 URLs**: 18 pages (including the three legal pages and the blog hub) and 18 articles. An intentional route change must update that number and `ROUTES` together.
+The validator reads the sitemap, so a route that is missing from the sitemap is a route that is not checked. It derives the page set from `sitemap.xml`, verifies that there are no duplicate URLs and fails if a canonical route is not present or usable. An intentional route change must be added once to `ROUTES` and its content registry.
 
 ## What the crawl checks
 

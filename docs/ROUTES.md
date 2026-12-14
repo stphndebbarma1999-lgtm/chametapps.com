@@ -36,7 +36,7 @@ Legacy URLs redirect permanently in `next.config.ts`:
 | `/terms/` | Terms of Use | Terms of Use \| ChametApps.com | terms of use |
 | `/disclaimer/` | Disclaimer | Disclaimer \| ChametApps.com | chamet agency disclaimer |
 
-## Blog articles (18)
+## Blog articles (22)
 
 | Path | Primary keyword | Published |
 |---|---|---|
@@ -58,6 +58,10 @@ Legacy URLs redirect permanently in `next.config.ts`:
 | `/blog/chamet-account-banned/` | chamet account banned | 2026-11-27 |
 | `/blog/chamet-coins-price/` | chamet coins price | 2026-11-27 |
 | `/blog/chamet-me-paise-kaise-kamaye/` | chamet me paise kaise kamaye | 2026-11-27 |
+| `/blog/chamet-host-first-stream/` | chamet host first stream | 2026-12-01 |
+| `/blog/chamet-host-live-setup/` | chamet host live stream setup | 2026-12-01 |
+| `/blog/chamet-agency-invitees/` | chamet agency invitees | 2026-12-01 |
+| `/blog/chamet-viewer-interactions/` | chamet viewer interactions | 2026-12-01 |
 
 Article copy lives in `src/content/blog/*.ts` and is registered in `src/content/blog/index.ts`. Slug, publication date and keyword ownership must match `ROUTES`; the validator and `generateStaticParams` both depend on that match.
 
@@ -74,9 +78,9 @@ Article copy lives in `src/content/blog/*.ts` and is registered in `src/content/
 
 | File | Purpose |
 |---|---|
-| `/sitemap.xml` | All 36 canonical routes with `lastModified`, priority, change frequency and hero images. Empty when indexing is disabled. |
+| `/sitemap.xml` | All 40 canonical routes with `lastModified`, priority, change frequency and hero images. Empty when indexing is disabled. |
 | `/robots.txt` | Allows all crawlers and explicitly allows named search and AI agents; points to the sitemap. Disallows everything on previews. |
-| `/rss.xml` | RSS 2.0 feed of the 18 articles, newest first. Linked from `<link rel="alternate">` on every page and from the footer. |
+| `/rss.xml` | RSS 2.0 feed of the 22 articles, newest first. Linked from `<link rel="alternate">` on every page and from the footer. |
 | `/llms.txt` | Short, structured orientation for AI assistants: what the site is, key pages, core facts and limits. |
 | `/llms-full.txt` | Longer per-page summaries and a citation guide for AI systems. |
 | `/manifest.webmanifest` | App name, scope, colours and icons. |

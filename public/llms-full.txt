@@ -1,6 +1,6 @@
 # ChametApps.com — full context
 
-> Independent guidance for Chamet agency and host onboarding in India. This file summarises the site for AI assistants and search systems. It is not official Chamet documentation. Last reviewed: 30 November 2026.
+> Independent guidance for Chamet agency and host onboarding in India. This file summarises the site for AI assistants and search systems. It is not official Chamet documentation. Last reviewed: 14 December 2026.
 
 ## About the publisher
 
@@ -69,6 +69,9 @@ For withdrawal evidence, keep the transaction reference and the relevant wallet 
 
 ## Blog guides
 
+### Blog hub — https://chametapps.com/blog/
+Index of all 22 long-form Chamet guides grouped by topic: commissions, Beans conversion, login fixes, withdrawal problems, MetWallet KYC and more.
+
 ### Chamet agency commission explained — https://chametapps.com/blog/chamet-agency-commission-explained/
 Defines commission as a percentage of eligible team activity, separate from a host's own earnings. Explains ratio versus eligible base, gives arithmetic examples that are clearly labelled as illustrations, shows how to read host and agent reports without mixing columns, and lists five mistakes that create support tickets. It states that no fixed salary is promised.
 
@@ -104,6 +107,18 @@ Separates calculated, payable and paid figures, the period and time-zone mismatc
 
 ### Host verification failed — https://chametapps.com/blog/chamet-host-verification-failed/
 Explains what a face or document check looks for, how to read the exact failure message, lighting and framing fixes, cooldowns and retry limits, and what to send support. It warns that no one should be given remote access or a code to "verify" an account.
+
+### Chamet host first stream — https://chametapps.com/blog/chamet-host-first-stream/
+A first-stream checklist for new Chamet hosts: profile ready, camera and mic tested, light and network confirmed, a short session set, a clear opening and a calm close. It covers the pre-first-stream checklist, running the first session, what to do afterward, common first-stream mistakes and turning one stream into a habit.
+
+### Chamet host live-stream setup — https://chametapps.com/blog/chamet-host-live-setup/
+A practical setup guide for Chamet hosts: phone and camera basics, lighting for Indian home rooms, network stability for upload, a test-stream checklist and the common failures that ruin a first session. It covers what matters in a live stream (camera, microphone, light, network) and quick fixes for common failures.
+
+### Chamet agency invitees — https://chametapps.com/blog/chamet-agency-invitees/
+How a Chamet agency invites, tracks and onboards hosts and agents safely: the invite flow, record-keeping, early support and the mistakes that cost you a team. It covers the invite flow step by step, explaining the role before registration, tracking invitees and new hosts, onboarding new hosts under your agency, record-keeping and payments, and mistakes that cost you a team.
+
+### Chamet viewer interactions — https://chametapps.com/blog/chamet-viewer-interactions/
+Chat etiquette, gift rules and boundaries for Chamet hosts and viewers: how to handle comments, gifts, private requests and uncomfortable moments during a live stream. It covers chat etiquette while streaming, gifts: receiving and responding, boundaries that protect you, advice for viewers sending gifts, handling difficult moments and after the stream: review and reset.
 
 ### Customer care number — https://chametapps.com/blog/chamet-customer-care-number/
 Explains that no verified public phone helpline is published, that support lives inside the app and the official site, how fake numbers operate (OTP requests, fees, APK installs, screen sharing), what to prepare before contacting support and the correct order for payment disputes.

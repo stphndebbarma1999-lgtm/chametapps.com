@@ -491,6 +491,62 @@ export const ROUTES = {
     published: "2026-11-22",
     lastModified: UPDATED,
   },
+  postFirstStream: {
+    path: "/blog/chamet-host-first-stream/",
+    label: "First Stream Checklist",
+    title: "Chamet Host First Stream? Pre-Live Checklist and Mistakes",
+    description:
+      "Finish your first Chamet stream: profile ready, camera and mic tested, light and network confirmed, a short session set, a clear opening and a calm close.",
+    keywords: ["chamet host first stream", "chamet first live stream", "chamet host onboarding", "chamet host checklist", "chamet new host tips", "chamet host getting started"],
+    hero: "host",
+    parent: "blog",
+    priority: 0.7,
+    type: "article",
+    published: "2026-12-01",
+    lastModified: "2026-12-14",
+  },
+  postHostLiveSetup: {
+    path: "/blog/chamet-host-live-setup/",
+    label: "Live-Stream Setup",
+    title: "Chamet Host Live-Stream Setup: Camera, Mic, Light and Network",
+    description:
+      "Set up a Chamet live stream: phone and camera basics, lighting for Indian home rooms, network stability for upload, a test-stream checklist and common failures.",
+    keywords: ["chamet host live stream setup", "chamet host camera mic", "chamet lighting setup", "chamet network stability", "chamet test stream", "chamet host equipment", "chamet live streaming tips"],
+    hero: "host",
+    parent: "blog",
+    priority: 0.7,
+    type: "article",
+    published: "2026-12-01",
+    lastModified: "2026-12-14",
+  },
+  postAgencyInvitees: {
+    path: "/blog/chamet-agency-invitees/",
+    label: "Agency Invitees",
+    title: "Chamet Agency Invitees: Invitation Flow and Team Onboarding",
+    description:
+      "How a Chamet agency invites, tracks and onboards hosts and agents safely: the invite flow, record-keeping, early support and the mistakes that cost a team.",
+    keywords: ["chamet agency invitees", "chamet agency host onboarding", "chamet agency invite link", "chamet agency host management", "chamet agency registration", "chamet agency team building"],
+    hero: "agency",
+    parent: "blog",
+    priority: 0.7,
+    type: "article",
+    published: "2026-12-01",
+    lastModified: "2026-12-14",
+  },
+  postViewerInteractions: {
+    path: "/blog/chamet-viewer-interactions/",
+    label: "Viewer Interactions",
+    title: "Chamet Viewer Interactions: Chat Etiquette, Gift Rules and Boundaries",
+    description:
+      "Chat etiquette, gift rules and boundaries for Chamet hosts and viewers: how to handle comments, gifts, private requests and uncomfortable moments during a live stream.",
+    keywords: ["chamet viewer interactions", "chamet chat etiquette", "chamet gift rules", "chamet host boundaries", "chamet live stream chat", "chamet viewer safety"],
+    hero: "support",
+    parent: "blog",
+    priority: 0.7,
+    type: "article",
+    published: "2026-12-01",
+    lastModified: "2026-12-14",
+  },
 } as const satisfies Record<string, RouteDef>;
 
 export type RouteKey = keyof typeof ROUTES;

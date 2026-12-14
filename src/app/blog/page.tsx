@@ -62,7 +62,7 @@ export default function BlogPage() {
         }
       >
         <p>
-          Eighteen long-form guides on commission, Beans, withdrawals, verification, login problems and agency checks, written for readers in India who want the honest
+          Twenty-two long-form guides on commission, Beans, withdrawals, verification, login problems and agency checks, written for readers in India who want the honest
           version of how the platform workflow fits together.
         </p>
       </Hero>
@@ -70,7 +70,7 @@ export default function BlogPage() {
       <WaveDivider />
 
       <Section tone="surface" labelledBy="blog-intro">
-        <QuickAnswer answer="This library holds eighteen long-form guides for Chamet hosts and agencies in India, grouped into agency basics, payments, troubleshooting and hosting. Every guide names the party that controls each decision, carries a last-updated date and avoids fixed exchange rates or promised income." />
+        <QuickAnswer answer="This library holds twenty-two long-form guides for Chamet hosts and agencies in India, grouped into agency basics, payments, troubleshooting and hosting. Every guide names the party that controls each decision, carries a last-updated date and avoids fixed exchange rates or promised income." />
         <div className="prose-site mt-8 max-w-3xl">
           <h2 id="blog-intro" data-reveal>
             What this blog covers, and what it avoids
