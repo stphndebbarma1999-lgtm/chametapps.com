@@ -11,6 +11,11 @@ export const RELATED_GUIDES: Record<string, RelatedLink[]> = {
     { href: "/blog/chamet-me-paise-kaise-kamaye/", label: "Paise kaise kamaye", note: "The three earning routes and the maths behind them." },
     { href: "/blog/chamet-agency-near-me/", label: "Agency near me checks", note: "How to verify an online agency before you join." },
   ],
+  "/guides": [
+    { href: "/chamet-app-download/", label: "App Centre", note: "Official download routes, installation and first sign-in." },
+    { href: "/chamet-host-registration/", label: "Host Centre", note: "Registration, profile setup, live streaming and earnings." },
+    { href: "/chamet-agency-registration/", label: "Agency Centre", note: "Role setup, login, reports, invitees and commission." },
+  ],
   "/chamet-agency-registration": [
     { href: "/blog/chamet-agency-commission-explained/", label: "Commission explained", note: "What the agency account can earn and what it cannot promise." },
     { href: "/blog/chamet-agency-vs-host-account/", label: "Agency vs host account", note: "Pick the role that matches the work you want to do." },

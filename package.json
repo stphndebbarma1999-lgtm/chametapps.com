@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-site.mjs",
-    "validate:local": "node scripts/validate-local.mjs"
+    "validate:local": "node scripts/validate-local.mjs",
+    "validate:editorial": "node scripts/validate-editorial.mjs"
   },
   "engines": {
     "node": ">=20.9.0"

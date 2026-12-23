@@ -61,6 +61,9 @@ export default function HostPage() {
           Follow the registration and profile steps in order. Our example uses email registration; choose the method offered to you and use the same account when
           signing in to the app.
         </p>
+        <p className="text-sm">
+          Referral disclosure: this invitation is for joining an agency through ChametApps.com. Agency membership is optional, and all guides remain free to read.
+        </p>
       </Hero>
 
       <WaveDivider />
@@ -185,6 +188,9 @@ export default function HostPage() {
         <div className="mt-8 flex flex-wrap gap-3">
           {REGISTER}
         </div>
+        <p className="mt-3 text-sm">
+          Referral disclosure: this host invitation belongs to an agency route through ChametApps.com. Agency membership is optional.
+        </p>
         <p className="mt-4 text-sm">
           Want to recruit a team instead? See <Link href="/chamet-agency-registration/">Chamet agency registration</Link>.
         </p>

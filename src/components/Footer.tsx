@@ -16,6 +16,7 @@ const GUIDES = [
   { href: "/chamet-help/", label: "Help & payment problems" },
 ];
 const SITE_LINKS = [
+  { href: "/guides/", label: "Guide centres" },
   { href: "/chamet-app-download/", label: "App download" },
   { href: "/chamet-agency-india/", label: "Chamet agency in India" },
   { href: "/blog/", label: "Guides blog" },
@@ -35,7 +36,7 @@ export function Footer() {
         <div className="space-y-4">
           <Logo />
           <p className="text-sm">
-            ChametApps.com is a certified Chamet agency website providing registration and onboarding guidance. It is not the official Chamet
+            ChametApps.com is an independent Chamet guide website providing registration and onboarding guidance. It is not the official Chamet
             website. Registration links include agency referrals. Earnings depend on eligible activity and applicable rules.
           </p>
         </div>

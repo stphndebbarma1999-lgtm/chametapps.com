@@ -9,7 +9,7 @@ export const disclaimerContent: PageContent = {
       heading: "Not the official Chamet website",
       blocks: [
         p("ChametApps.com is not operated by Chamet. It is an independent guidance site that publishes tutorials, explanations and an agency referral route. References to Chamet, MetWallet and other services describe those services; they do not imply partnership, endorsement or official status."),
-        p("The phrase “certified Chamet agency” has appeared on this site as a description provided by the site owner. We do not display certificate numbers or official badges, and we cannot provide official verification of an account or an agency."),
+        p("We do not display certificate numbers or official badges, and we cannot provide official verification of an account or an agency."),
         p("For official information about the platform, its rules, its app and its payment policies, visit the official Chamet website. For wallet issues, use MetWallet support."),
       ],
     },

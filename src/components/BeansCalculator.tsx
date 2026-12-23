@@ -1,9 +1,10 @@
 "use client";
 
 import { useId, useMemo, useState } from "react";
+import { BEANS_PER_USD, HOST_WITHDRAWAL_MINIMUM_USD, PLATFORM_FACTS } from "@/lib/platform-facts";
 
-const BEANS_PER_DOLLAR = 10000;
-const MIN_USD = 10;
+const BEANS_PER_DOLLAR = BEANS_PER_USD;
+const MIN_USD = HOST_WITHDRAWAL_MINIMUM_USD;
 
 function format(value: number, digits = 2) {
   return value.toLocaleString("en-IN", { minimumFractionDigits: digits, maximumFractionDigits: digits });
@@ -87,6 +88,10 @@ export function BeansCalculator() {
       )}
       <p className="mt-2 text-xs! text-body">
         Estimate only. The app, the wallet and your bank decide the final amount, the rate and any fee. This page cannot access your account.
+      </p>
+      <p className="mt-2 text-xs! text-body">
+        Source: <a href={PLATFORM_FACTS.beansPerUsd.officialSource} target="_blank" rel="noopener">Chamet host earnings</a>; source reviewed
+        {" "}{PLATFORM_FACTS.beansPerUsd.sourceReviewed}; editor checked {PLATFORM_FACTS.beansPerUsd.editorChecked}.
       </p>
     </div>
   );

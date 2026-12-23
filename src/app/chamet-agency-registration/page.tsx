@@ -56,6 +56,9 @@ export default function AgencyPage() {
         <p>
           Create an agency account, complete the requested contact information and learn where to find your invitation links.
         </p>
+        <p className="text-sm">
+          Referral disclosure: this invitation creates an agency relationship with ChametApps.com. Reading this guide does not require using the link.
+        </p>
       </Hero>
 
       <WaveDivider />
@@ -124,6 +127,9 @@ export default function AgencyPage() {
                 error before continuing.
               </p>
               <div className="flex flex-wrap gap-3 pt-2">{REGISTER}</div>
+              <p className="mt-3 text-sm">
+                Referral disclosure: this is an agency invitation link for ChametApps.com. It is not required to read the guide.
+              </p>
             </>
           }
         />
@@ -148,6 +154,9 @@ export default function AgencyPage() {
         <div className="mt-8 flex flex-wrap gap-3">
           {REGISTER}
         </div>
+        <p className="mt-3 text-sm">
+          Referral disclosure: using this link creates an agency relationship through ChametApps.com. Guides remain available without registration.
+        </p>
       </Section>
     </>
   );

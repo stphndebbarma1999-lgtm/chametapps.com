@@ -4,7 +4,6 @@ import { Faq, type FaqItem } from "@/components/Faq";
 import { Hero } from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
 import { NextSteps } from "@/components/NextSteps";
-import { QuickAnswer } from "@/components/QuickAnswer";
 import { Section } from "@/components/Section";
 import { WaveDivider } from "@/components/WaveDivider";
 import { BLOG_CATEGORIES, BLOG_POSTS } from "@/content/blog";
@@ -62,7 +61,7 @@ export default function BlogPage() {
         }
       >
         <p>
-          Twenty-two long-form guides on commission, Beans, withdrawals, verification, login problems and agency checks, written for readers in India who want the honest
+          Twenty-three long-form guides on commission, Beans, withdrawals, verification, login problems and agency checks, written for readers in India who want the honest
           version of how the platform workflow fits together.
         </p>
       </Hero>
@@ -70,7 +69,6 @@ export default function BlogPage() {
       <WaveDivider />
 
       <Section tone="surface" labelledBy="blog-intro">
-        <QuickAnswer answer="This library holds twenty-two long-form guides for Chamet hosts and agencies in India, grouped into agency basics, payments, troubleshooting and hosting. Every guide names the party that controls each decision, carries a last-updated date and avoids fixed exchange rates or promised income." />
         <div className="prose-site mt-8 max-w-3xl">
           <h2 id="blog-intro" data-reveal>
             What this blog covers, and what it avoids

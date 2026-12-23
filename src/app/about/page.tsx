@@ -19,7 +19,7 @@ export default function AboutPage() {
     <>
       <Hero page="about" hero="aboutContact" title="About ChametApps.com">
         <p>
-          ChametApps.com is a certified Chamet agency website providing agency and host registration guidance. Our illustrated tutorials cover account setup, the agency
+          ChametApps.com is an independent Chamet guide website providing agency and host registration guidance. Our illustrated tutorials cover account setup, the agency
           dashboard, wallet linking and cash out.
         </p>
       </Hero>
@@ -39,7 +39,7 @@ export default function AboutPage() {
             through them, you join with our agency.
           </p>
           <p>
-            The “certified Chamet agency” description is provided by the site owner. We do not display certificate numbers or official badges, and we do not operate the
+            We do not display certificate numbers or official badges, and we do not operate the
             Chamet platform.
           </p>
         </div>

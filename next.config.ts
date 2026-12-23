@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
     imageSizes: [96, 160, 200, 240, 320],
   },
   async redirects() {
+    const wwwHost = [{ type: "host" as const, value: "www.chametapps.com" }];
     // Consolidate the production Vercel alias onto the main domain with one permanent hop.
     // Matches this exact host only: other *.vercel.app preview URLs, localhost and
     // chametapps.com are unaffected. Query strings are forwarded automatically.
@@ -27,6 +28,10 @@ const nextConfig: NextConfig = {
       { source: "/host.html", destination: "/chamet-host-registration/", permanent: true },
       { source: "/agency", destination: "/chamet-agency-registration/", permanent: true },
       { source: "/host", destination: "/chamet-host-registration/", permanent: true },
+      // Canonical hostname: legacy file paths are resolved before the directory catch-all.
+      { source: "/", has: wwwHost, destination: "https://chametapps.com/", permanent: true },
+      { source: "/:file(.*\\.[A-Za-z0-9]+)", has: wwwHost, destination: "https://chametapps.com/:file", permanent: true },
+      { source: "/:path+", has: wwwHost, destination: "https://chametapps.com/:path+/", permanent: true },
       { source: "/", has, destination: "https://chametapps.com/", permanent: true },
       // Files keep their exact path (e.g. /agency.html, /sitemap.xml) — no trailing slash added.
       { source: "/:file(.*\\.[A-Za-z0-9]+)", has, destination: "https://chametapps.com/:file", permanent: true },

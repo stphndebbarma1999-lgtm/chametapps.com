@@ -21,9 +21,11 @@ import { postFirstStream } from "./first-stream";
 import { postHostLiveSetup } from "./host-live-setup";
 import { postAgencyInvitees } from "./agency-invitees";
 import { postViewerInteractions } from "./viewer-interactions";
+import { postHostLevels } from "./host-levels";
 
 /** All published guides, newest first. */
 export const BLOG_POSTS: BlogPost[] = [
+  postHostLevels,
   postPaise,
   postCoins,
   postAppNotWorking,

@@ -15,7 +15,7 @@ export const homeContent: PageContent = {
           "That separation matters because most confusion starts with the wrong door. A new host who opens the agency portal will not find a streaming profile, and an agent who signs in to the app will not find invitation links or team reports. If your goal is to go live, start with [Chamet host registration](/chamet-host-registration/). If your goal is to build a team, start with [Chamet agency registration](/chamet-agency-registration/). If you only need the app, read the [Chamet app download guide](/chamet-app-download/) first.",
         ),
         p(
-          "ChametApps.com is not the official Chamet platform. We are a certified Chamet agency website (a description provided by the site owner) that publishes illustrated registration, dashboard and withdrawal walkthroughs. Our registration buttons are agency referral links, which means a new account created through them joins our agency. You can still read every guide without registering, compare agencies and decide later. Nothing on this site collects your Chamet password, OTP or payment password.",
+          "ChametApps.com is not the official Chamet platform. We are an independent Chamet guide website that publishes illustrated registration, dashboard and withdrawal walkthroughs. Our registration buttons are agency referral links, which means a new account created through them joins our agency. You can still read every guide without registering, compare agencies and decide later. Nothing on this site collects your Chamet password, OTP or payment password.",
         ),
         p(
           "In practical terms, Chamet combines three products in one ecosystem: the consumer app, a creator earnings system built on Beans, and an agency layer that supplies onboarding, invitations and reporting. Each product has its own screens, support route and rules. Understanding which layer you are using is the fastest way to stop guessing where a button, balance or error message should appear.",
@@ -259,7 +259,7 @@ export const homeContent: PageContent = {
   faqs: [
     {
       q: "Is ChametApps.com the official Chamet website?",
-      a: "No. ChametApps.com is an independent certified Chamet agency website that publishes registration and withdrawal guides. The official platform is chamet.com, and the agency portal is a separate browser application. Our registration links are agency referral links.",
+      a: "No. ChametApps.com is an independent Chamet guide website that publishes registration and withdrawal guides. The official platform is chamet.com, and the agency portal is a separate browser application. Our registration links are agency referral links.",
     },
     {
       q: "Should I register as a Chamet host or an agency?",

@@ -160,6 +160,12 @@ for (const a of assets) {
 // Status codes for edge cases
 const nf = await get("/this-page-does-not-exist/");
 if (nf.status !== 404) warn(`unknown page returns ${nf.status} (expected 404)`);
+for (const legacy of ["/agency.html", "/host.html", "/agency", "/host"]) {
+  const res = await get(legacy);
+  if (res.status !== 308 && res.status !== 301) {
+    warn(`legacy URL ${legacy}: ${res.status} (expected 301 redirect)`);
+  }
+}
 const robots = await (await get("/robots.txt")).text();
 if (/Disallow: \/_next|Disallow: \/images/.test(robots)) warn("robots.txt blocks rendering assets");
 

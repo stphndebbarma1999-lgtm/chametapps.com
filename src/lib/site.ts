@@ -48,8 +48,8 @@ export const WA = {
  * Date the official Chamet source pages cited on the site were last checked.
  * Fixed value: update it only after re-checking the sources, never automatically.
  */
-export const SOURCES_CHECKED = "2026-11-26";
-export const SOURCES_CHECKED_LABEL = "26 November 2026";
+export const SOURCES_CHECKED = "2026-12-23";
+export const SOURCES_CHECKED_LABEL = "23 December 2026";
 
 /** Official Chamet pages cited as sources. */
 export const SOURCES = {

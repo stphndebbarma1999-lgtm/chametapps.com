@@ -101,10 +101,10 @@ export const aboutContent: PageContent = {
     },
     {
       id: "imagery-and-claims",
-      heading: "About the images and the “certified agency” description",
+      heading: "About the images and our agency status",
       blocks: [
         p("The portraits in our banners are promotional illustrations generated for this site. They are not staff, hosts, customers or testimonials, and they should not be read as evidence of results. The screenshots are illustrative examples from an account flow."),
-        p("The phrase “certified Chamet agency” has appeared on this site as a description provided by the site owner. We do not display certificate numbers or official badges, and we do not claim to be Chamet's official representative. If you need official confirmation of an agency's status, ask the platform."),
+        p("We do not display certificate numbers or official badges, and we do not claim to be Chamet's official representative. If you need official confirmation of an agency's status, ask the platform."),
         p("We would rather under-claim than mislead. A reader who understands the limits of a guide is better equipped to ask the right question when something goes wrong."),
       ],
     },

@@ -27,7 +27,7 @@ export const termsContent: PageContent = {
       heading: "No official affiliation",
       blocks: [
         p("ChametApps.com is not operated by Chamet. It is an independent guidance site with an agency referral route. References to Chamet, MetWallet and other services are descriptive; they do not imply endorsement, partnership or official status."),
-        p("The “certified Chamet agency” description has appeared on this site as a statement provided by the site owner. We do not display certificate numbers or official badges, and we do not claim to speak for the platform."),
+        p("We do not display certificate numbers or official badges, and we do not claim to speak for the platform."),
         p("If you need official confirmation of an account, a policy or an agency, ask Chamet directly. We cannot provide official verification."),
       ],
     },

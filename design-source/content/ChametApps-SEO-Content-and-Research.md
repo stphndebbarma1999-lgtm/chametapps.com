@@ -9,7 +9,7 @@ Use ChametApps.com as the brand throughout. The owner confirms the agency is cer
 
 Keep the existing /host.html and /agency.html URLs. The new paths proposed below require a check for existing equivalents before implementation. Do not rename established pages solely to insert keywords. Preserve existing contact/blog URLs and useful content. No agency-changing guide is proposed.
 
-Public positioning: ChametApps.com is a certified Chamet agency website providing registration and setup guidance. It is not the official Chamet platform website.
+Public positioning: ChametApps.com is an independent Chamet guide website providing registration and setup guidance. It is not the official Chamet platform website.
 
 Official website: https://www.chamet.com/
 Agency portal: https://agent.rchamet.com/
@@ -127,7 +127,7 @@ Button: Choose Your Withdrawal Guide → /chamet-withdrawal/
 
 ## About ChametApps.com
 
-ChametApps.com is a certified Chamet agency website offering agency and host registration guidance. We provide illustrated instructions and help you find the relevant setup steps.
+ChametApps.com is an independent Chamet guide website offering agency and host registration guidance. We provide illustrated instructions and help you find the relevant setup steps.
 
 We are not the official Chamet platform website. Visit www.chamet.com for official platform information, or agent.rchamet.com for the agency portal.
 
@@ -544,7 +544,7 @@ Contact description: Contact ChametApps.com for agency or host registration guid
 
 # About ChametApps.com
 
-ChametApps.com is a certified Chamet agency website providing agency and host registration guidance. Our illustrated tutorials cover account setup, the agency dashboard, wallet linking and cash out.
+ChametApps.com is an independent Chamet guide website providing agency and host registration guidance. Our illustrated tutorials cover account setup, the agency dashboard, wallet linking and cash out.
 
 We help readers identify their next step and understand the screens shown in our guides. Our registration links are agency referral links.
 
@@ -566,7 +566,7 @@ Suggested message: “Hello, I need help with Chamet [host/agency] registration.
 
 ## Footer Copy
 
-ChametApps.com is a certified Chamet agency website providing registration and onboarding guidance. It is not the official Chamet website. Registration links include agency referrals. Earnings depend on eligible activity and applicable rules.
+ChametApps.com is an independent Chamet guide website providing registration and onboarding guidance. It is not the official Chamet website. Registration links include agency referrals. Earnings depend on eligible activity and applicable rules.
 
 Official website: www.chamet.com | Agency portal: agent.rchamet.com
 

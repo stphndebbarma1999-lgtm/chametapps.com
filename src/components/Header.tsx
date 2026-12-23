@@ -10,6 +10,7 @@ const NAV = [
   { href: "/chamet-agency-registration/", label: "Agency" },
   { href: "/chamet-host-registration/", label: "Host" },
   { href: "/chamet-agency-login/", label: "Dashboard" },
+  { href: "/guides/", label: "Guides" },
 ] as const;
 
 const WITHDRAWALS = [

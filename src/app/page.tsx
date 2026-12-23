@@ -31,7 +31,7 @@ export default function HomePage() {
       <Hero
         page="home"
         hero="home"
-        accent="Chamet App Certified Agency"
+        accent="Independent Chamet Guides"
         title="Chamet Agency — Join as an Agency or Host"
         actions={
           <>
@@ -117,7 +117,7 @@ export default function HomePage() {
             About ChametApps.com
           </h2>
           <p>
-            ChametApps.com is a certified Chamet agency website offering agency and host registration guidance. We provide illustrated instructions and help you find
+            ChametApps.com is an independent Chamet guide website offering agency and host registration guidance. We provide illustrated instructions and help you find
             the relevant setup steps.
           </p>
           <p>

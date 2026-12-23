@@ -28,7 +28,7 @@ export type RouteDef = {
   lastModified: string;
 };
 
-const UPDATED = "2026-11-28";
+const UPDATED = "2026-12-23";
 
 export const ROUTES = {
   home: {
@@ -155,6 +155,17 @@ export const ROUTES = {
     priority: 0.75,
     lastModified: "2026-11-30",
   },
+  guides: {
+    path: "/guides/",
+    label: "Guide Centres",
+    title: "Chamet Guide Centres: App, Host, Agency, Payments & Safety",
+    description:
+      "Find the right Chamet guide by topic: app setup, hosting, agencies, payments, troubleshooting and account safety.",
+    keywords: ["chamet guides", "chamet help centre", "chamet app guide", "chamet host guide", "chamet agency guide", "chamet withdrawal guide"],
+    hero: "help",
+    priority: 0.8,
+    lastModified: "2026-12-23",
+  },
   blog: {
     path: "/blog/",
     label: "Blog",
@@ -220,6 +231,25 @@ export const ROUTES = {
     hero: "aboutContact",
     priority: 0.3,
     lastModified: UPDATED,
+  },
+  postHostLevels: {
+    path: "/blog/chamet-host-levels-feature-access/",
+    label: "Host Levels and Feature Access",
+    title: "Chamet Host Levels Explained: Live Room, 1v1 and Party Room",
+    description:
+      "Check Chamet host feature availability: Level 1 live rooms, account-dependent 1v1 chat and Party Room access at Level 6.",
+    keywords: [
+      "chamet host levels",
+      "chamet party room",
+      "chamet 1v1 video chat",
+      "chamet host level requirements",
+    ],
+    hero: "host",
+    parent: "blog",
+    priority: 0.7,
+    type: "article",
+    published: "2026-12-23",
+    lastModified: "2026-12-23",
   },
   postCommission: {
     path: "/blog/chamet-agency-commission-explained/",
